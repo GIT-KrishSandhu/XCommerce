@@ -1,0 +1,17 @@
+# dependencies and build output
+node_modules/
+.next/
+coverage/
+.pnpm-store/
+*.tsbuildinfo
+
+# environment configuration
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# local tooling
+.DS_Store
+*.log
+.vercel/
